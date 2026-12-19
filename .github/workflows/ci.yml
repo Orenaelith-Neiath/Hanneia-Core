@@ -20,14 +20,16 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+
       - name: Install uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: "latest-known"
           enable-cache: true
-
-      - name: Set up Python
-        run: uv python install 3.14.11
 
       - name: Install dependencies
         run: uv sync --locked --all-groups
