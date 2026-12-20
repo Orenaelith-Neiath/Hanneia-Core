@@ -2,7 +2,7 @@
 name = "hanneia-core"
 version = "0.1.0"
 requires-python = ">=3.14"
-dependencies = [ ]
+dependencies = [ "pydantic-settings>=2.16.4" ]
 
 
 [build-system]
@@ -42,6 +42,7 @@ addopts = [ "-ra" ]
 python_version = "3.14"
 mypy_path = "src"
 files = [ "src" ]
+plugins = [ "pydantic.mypy" ]
 warn_unused_configs = true
 warn_redundant_casts = true
 warn_unused_ignores = true
