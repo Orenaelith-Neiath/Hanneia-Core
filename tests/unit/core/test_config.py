@@ -69,7 +69,7 @@ def test_settings_requires_database_password(
     monkeypatch.delenv("HANNEIA_DATABASE_PASSWORD", raising=False)
 
     with pytest.raises(ValidationError):
-        Settings()
+        Settings.model_validate({})
 
 
 def test_get_settings_returns_cached_instance(
