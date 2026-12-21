@@ -2,7 +2,12 @@
 name = "hanneia-core"
 version = "0.1.0"
 requires-python = ">=3.14"
-dependencies = [ "pydantic-settings>=2.16.4" ]
+dependencies = [
+ "fastapi>=0.168.3",
+ "httpx>=0.29.0",
+ "pydantic-settings>=2.16.4",
+ "uvicorn[standard]>=0.58.0",
+]
 
 
 [build-system]

@@ -1,8 +1,8 @@
-# src\hanneia_core\core\logging.py
+# src\hanneia_core\server\settings\logging.py
 
 import logging
 
-from hanneia_core.core.config import get_settings
+from hanneia_core.server.settings.config import get_settings
 
 
 def setup_logging() -> None:
