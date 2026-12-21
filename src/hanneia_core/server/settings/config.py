@@ -1,4 +1,4 @@
-# src\hanneia_core\core\config.py
+# src\hanneia_core\server\settings\config.py
 
 from functools import lru_cache
 from typing import Literal
@@ -32,6 +32,7 @@ class Settings(BaseSettings):
     database_pool_size: int = Field(default=5, ge=1)
     database_max_overflow: int = Field(default=10, ge=0)
     database_echo: bool = False
+    model_url: str = "http://192.168.1.100:8000/v1"
 
 
 @lru_cache
