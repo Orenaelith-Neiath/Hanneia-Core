@@ -10,9 +10,7 @@ async def test_model_inference() -> None:
     client = ModelClient(get_model())
 
     try:
-        result = await client.generate(
-            "Responde brevemente: ¿Qué es Hanneia?"
-        )
+        result = await client.generate("Responde brevemente: ¿Qué es Hanneia?")
 
         assert isinstance(result, str)
         assert len(result.strip()) > 0
